@@ -1,26 +1,155 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="style.css">
-    <title>CineDev - Meus Favoritos</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Archive — Meu Site de Cinema</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&display=swap" rel="stylesheet" />
 </head>
-<body>
-    <header>
-        <h1>🎬 Meu Top Cinema</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="contato.html">Contato</a>
-        </nav>
-    </header>
+<body class="film-grain">
 
-    <main class="vitrine">
-        <div class="card">
-            <img src="URL_DA_IMAGEM_AQUI" alt="Poster do Filme">
-            <h3>Título do Filme 1</h3>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-icon">🎬</span>
+        <span class="nav-logo-text">The Archive</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Vitrine</a>
+        <div class="nav-divider"></div>
+        <a href="contato.html" class="nav-link">✉ Contato</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-line hero-line-left"></div>
+    <div class="hero-line hero-line-right"></div>
+
+    <div class="hero-content">
+      <p class="hero-subtitle">Uma curadoria pessoal</p>
+      <h1 class="hero-title"><em>The Archive</em></h1>
+      <div class="hero-divider"></div>
+      <p class="hero-desc">Meus filmes favoritos</p>
+    </div>
+
+    <div class="hero-scroll">
+      <span class="scroll-arrow">&#8964;</span>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <div class="section-header">
+      <div class="section-line"></div>
+      <span class="section-label">Seleção</span>
+    </div>
+
+    <div class="movie-grid">
+
+      <!-- Card 1 -->
+      <div class="movie-card" id="card-1">
+        <div class="card-image-wrapper">
+          <img src="https://media.base44.com/images/public/user_69ef3b4e8172ddd1991ac222/12ec20fbe_White_chicks.jpg" alt="White Chicks" class="card-img" />
+          <div class="card-glow"></div>
+          <div class="card-gradient"></div>
+          <span class="card-index">01</span>
         </div>
-        </main>
+        <div class="card-body">
+          <h3 class="card-title">White Chicks</h3>
+          <p class="card-meta">2004 · Comédia</p>
+          <p class="card-desc">
+            Lançado em junho de 2004, White Chicks chegou às telas como uma comédia completamente absurda — e foi exatamente isso que o público amou. Dirigido por Keenen Ivory Wayans, o filme acompanha dois agentes do FBI que precisam se disfarçar como mulheres brancas e loiras. Apesar das críticas negativas, o público lotou as salas e transformou o filme em um sucesso de bilheteria, arrecadando mais de US$ 113 milhões mundialmente. Até hoje é considerado um clássico cult das comédias dos anos 2000.
+          </p>
+          <div class="star-rating" data-movie="1">
+            <div class="stars">
+              <span class="star" data-value="1">&#9733;</span>
+              <span class="star" data-value="2">&#9733;</span>
+              <span class="star" data-value="3">&#9733;</span>
+              <span class="star" data-value="4">&#9733;</span>
+              <span class="star" data-value="5">&#9733;</span>
+            </div>
+            <span class="rating-info"></span>
+            <button class="breakdown-toggle">Ver</button>
+            <div class="breakdown hidden"></div>
+          </div>
+        </div>
+      </div>
 
-    <script src="script.js"></script>
+      <!-- Card 2 -->
+      <div class="movie-card" id="card-2">
+        <div class="card-image-wrapper">
+          <img src="https://media.base44.com/images/public/user_69ef3b4e8172ddd1991ac222/d851216ff_Avengers_Infinity_War.jpg" alt="Avengers: Infinity War" class="card-img" />
+          <div class="card-glow"></div>
+          <div class="card-gradient"></div>
+          <span class="card-index">02</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Avengers: Infinity War</h3>
+          <p class="card-meta">2018 · Ação / Ficção Científica</p>
+          <p class="card-desc">
+            Estreado em abril de 2018, Avengers: Infinity War foi o evento cinematográfico mais aguardado da década. Resultado de 10 anos de construção do Universo Marvel, o filme reuniu quase todos os heróis contra o temível Thanos. A reação nas salas foi histórica: aplausos, gritos e — principalmente — um silêncio atônito no final. O estalo dos dedos de Thanos deixou o mundo em choque. O filme arrecadou US$ 2 bilhões nas bilheterias mundiais.
+          </p>
+          <div class="star-rating" data-movie="2">
+            <div class="stars">
+              <span class="star" data-value="1">&#9733;</span>
+              <span class="star" data-value="2">&#9733;</span>
+              <span class="star" data-value="3">&#9733;</span>
+              <span class="star" data-value="4">&#9733;</span>
+              <span class="star" data-value="5">&#9733;</span>
+            </div>
+            <span class="rating-info"></span>
+            <button class="breakdown-toggle">Ver</button>
+            <div class="breakdown hidden"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="movie-card" id="card-3">
+        <div class="card-image-wrapper">
+          <img src="https://media.base44.com/images/public/user_69ef3b4e8172ddd1991ac222/ce23d81a0_The_Amazing_Spider-Man_Poster.jpg" alt="The Amazing Spider-Man" class="card-img" />
+          <div class="card-glow"></div>
+          <div class="card-gradient"></div>
+          <span class="card-index">03</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">The Amazing Spider-Man</h3>
+          <p class="card-meta">2012 · Ação / Aventura</p>
+          <p class="card-desc">
+            Lançado em julho de 2012, The Amazing Spider-Man chegou como um reboot ousado apenas 5 anos após a trilogia de Sam Raimi. Com Andrew Garfield no papel do Homem-Aranha e Emma Stone como Gwen Stacy, o filme apostou em um tom mais sombrio e pessoal. A recepção do público foi amplamente positiva — as cenas de ação fluidas e a química entre os protagonistas conquistaram fãs ao redor do mundo, arrecadando mais de US$ 750 milhões globalmente.
+          </p>
+          <div class="star-rating" data-movie="3">
+            <div class="stars">
+              <span class="star" data-value="1">&#9733;</span>
+              <span class="star" data-value="2">&#9733;</span>
+              <span class="star" data-value="3">&#9733;</span>
+              <span class="star" data-value="4">&#9733;</span>
+              <span class="star" data-value="5">&#9733;</span>
+            </div>
+            <span class="rating-info"></span>
+            <button class="breakdown-toggle">Ver</button>
+            <div class="breakdown hidden"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>🎬 The Archive © 2026</span>
+    <span>Feito com paixão por cinema</span>
+  </footer>
+
+  <!-- SHUTTER TRANSITION -->
+  <div class="shutter" id="shutter"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
